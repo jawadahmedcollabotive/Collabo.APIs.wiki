@@ -1,1 +1,1 @@
-Welcome to the Collabo.APIs wiki!
+Welcome to the Collabotive APIs client library wiki!
